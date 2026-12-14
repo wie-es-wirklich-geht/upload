@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1d232b; }
+h1 { font-size: 1.6em; } code, input { font-size: 15px; }
+input { width: 100%; padding: 8px; box-sizing: border-box; }
+button { margin-top: 10px; padding: 8px 16px; font-size: 15px; cursor: pointer; }
+a { color: #2b6cb0; }

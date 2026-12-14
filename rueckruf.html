@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok-Anmeldung</title><link rel="stylesheet" href="stil.css"></head>
+<body>
+<h1>Fast geschafft</h1>
+<p>Kopiere diese Adresse und füge sie im Agentic OS unter „Adresse nach der Anmeldung“ ein. Sie verlässt deinen Browser nicht.</p>
+<input id="adresse" readonly>
+<button id="kopieren" type="button">Kopieren</button>
+<p id="hinweis"></p>
+<script>
+  const feld = document.getElementById("adresse");
+  feld.value = location.href;
+  if (!location.search.includes("code=")) document.getElementById("hinweis").textContent = "In dieser Adresse steht kein Code. Die Anmeldung hat wohl nicht geklappt.";
+  document.getElementById("kopieren").addEventListener("click", async () => {
+    feld.select();
+    try { await navigator.clipboard.writeText(feld.value); } catch (e) { document.execCommand("copy"); }
+    document.getElementById("kopieren").textContent = "Kopiert";
+  });
+</script>
+</body></html>
